@@ -206,7 +206,7 @@ ggml types it will accept for each bucket. Post-unification, these are
 shared constants:
 
 - `transcribe::weights::kQuantLinearTypes` — F32, F16, BF16, Q4_0/1,
-  Q5_0/1, Q8_0, Q4_K, Q5_K, Q6_K.
+  Q5_0/1, Q8_0, Q2_K, Q3_K, Q4_K, Q5_K, Q6_K.
 - `transcribe::weights::kQuantConvTypes` — F32, F16.
 
 Every family must accept the full allowlist. A family that can't (e.g.
